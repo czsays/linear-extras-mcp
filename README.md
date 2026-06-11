@@ -1,5 +1,7 @@
 # linear-extras
 
+[![ci](https://github.com/czsays/linear-extras-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/czsays/linear-extras-mcp/actions/workflows/ci.yml)
+
 Companion MCP server that fills gaps in Linear's official MCP server (`mcp__linear__*`). Adds tools for object/operation pairs that Linear's GraphQL API supports but the official MCP doesn't expose yet.
 
 Designed to compose alongside the official Linear MCP server — list both in your MCP client config. When Linear's official MCP closes a gap, the corresponding tool here gets deleted.
